@@ -1,0 +1,5 @@
+{
+  "name": "My Music Library",
+  "description": "A personal music database app to store, search, and organize favorite songs.",
+  "requestFramePermissions": []
+}

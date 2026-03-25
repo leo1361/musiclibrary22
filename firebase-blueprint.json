@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "Music": {
+      "title": "Music",
+      "description": "A music track entry in the database",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "description": "Name of the music track" },
+        "artist": { "type": "string", "description": "Singer or author" },
+        "coverUrl": { "type": "string", "description": "URL of the album cover image", "format": "uri" },
+        "youtubeUrl": { "type": "string", "description": "URL of the YouTube video", "format": "uri" },
+        "genre": { "type": "string", "description": "Genre of the music" },
+        "language": { "type": "string", "description": "Language of the music" },
+        "userId": { "type": "string", "description": "ID of the user who created the entry" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp" }
+      },
+      "required": ["title", "artist", "userId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/music/{musicId}": {
+      "schema": { "$ref": "#/entities/Music" },
+      "description": "Collection of music tracks"
+    }
+  }
+}
